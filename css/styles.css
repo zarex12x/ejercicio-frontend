@@ -7,8 +7,31 @@ html {
 }
 body{
     font-size: 1.6rem;} /** 1 rem = 10 px**/
-
-.title{
-    color: red;
+img{
+    max-width: 100%;
+}
+.container{
+    width: 120rem;
+    margin: 0 auto;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+}
+.navbar a {
+    flex-basis:6% ;
 }
 
+.nav-items{
+    display: flex;
+   
+}
+.nav-items li{
+    margin-left: 0 3rem;
+    font-size: 3rem ;
+    list-style: none;
+}
+.nav-items a {
+    text-decoration: none;
+
+}
